@@ -67,9 +67,8 @@ Closing ICE closes the CLI windows it manages; terminals with running processes 
 
 ICE runs entirely locally. It makes no network connections and sends no telemetry.
 
-## Source & issues
+## Issues
 
-Source code: https://github.com/beabung/integrated-cli-environment
 Bug reports and feature requests: use this repository's **Issues** tab.
 
 ## License
@@ -136,9 +135,8 @@ Get-FileHash ".\Integrated CLI Environment.exe" -Algorithm SHA256
 
 ICE는 로컬에서만 동작하며 네트워크 연결이나 텔레메트리 전송이 없습니다.
 
-### 소스 및 이슈
+### 이슈
 
-소스 코드: https://github.com/beabung/integrated-cli-environment
 버그 제보·기능 요청은 이 저장소의 **Issues**를 이용해 주세요.
 
 ### 라이선스
